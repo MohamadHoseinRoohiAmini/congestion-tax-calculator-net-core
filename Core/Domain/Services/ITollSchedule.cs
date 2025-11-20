@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace congestion.calculator.Core.Core.Domain.Services
+namespace congestion.calculator.Core.Domain.Services
 {
     public interface ITollSchedule
     {

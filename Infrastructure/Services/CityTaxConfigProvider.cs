@@ -1,5 +1,5 @@
-﻿using congestion.calculator.Core.Core.Domain.Entities;
-using congestion.calculator.Core.Core.Domain.Services;
+﻿using congestion.calculator.Core.Domain.Entities;
+using congestion.calculator.Core.Domain.Services;
 using congestion.calculator.Infrastructure.Presistence;
 using System;
 using System.Linq;

@@ -1,5 +1,4 @@
-﻿using System;
-using congestion.calculator.Core.Core.Domain.Entities;
+﻿using congestion.calculator.Core.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 

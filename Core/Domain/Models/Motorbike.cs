@@ -1,6 +1,6 @@
-using congestion.calculator.Core.Core.Domain.Enums;
+using congestion.calculator.Core.Domain.Enums;
 
-namespace congestion.calculator.Core.Core.Domain.Models
+namespace congestion.calculator.Core.Domain.Models
 {
     public class Motorbike : IVehicle
     {

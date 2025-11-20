@@ -1,6 +1,6 @@
-﻿using congestion.calculator.Core.Core.Domain.Enums;
+﻿using congestion.calculator.Core.Domain.Enums;
 
-namespace congestion.calculator.Core.Core.Domain.Entities
+namespace congestion.calculator.Core.Domain.Entities
 {
     public class VehicleTypeConfig
     {

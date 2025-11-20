@@ -1,5 +1,5 @@
-using congestion.calculator.Core.Core.Domain.Models;
-using congestion.calculator.Core.Core.Domain.Services;
+using congestion.calculator.Core.Domain.Models;
+using congestion.calculator.Core.Domain.Services;
 using System;
 using System.Linq;
 public class CongestionTaxCalculator

@@ -1,4 +1,4 @@
-﻿namespace congestion.calculator.Core.Core.Domain.Enums
+﻿namespace congestion.calculator.Core.Domain.Enums
 {
     public enum VehicleType
     {

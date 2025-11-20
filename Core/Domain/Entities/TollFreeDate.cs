@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace congestion.calculator.Core.Core.Domain.Entities
+namespace congestion.calculator.Core.Domain.Entities
 {
     public class TollFreeDate
     {
